@@ -1,4 +1,4 @@
-# 🇷🇼 Muraho Live 
+#  Muraho Live 
 ### Real-Time AI Voice Translator & Cultural Copilot for Kigali, Rwanda
 **Hacktoberfest Hack Day Kigali 2026 — Build54 × ALX × GDG Rwanda × MLH**
 
@@ -10,38 +10,7 @@
 
 **Muraho Live** is a real-time, low-latency multimodal voice copilot designed specifically for navigating Kigali, Rwanda. Whether you are negotiating a moto fare with a motari in Giporoso, bargaining for passion fruit and avocado in Kimironko Market, or paying via MTN Mobile Money (*182#), Muraho Live translates vernacular Kinyarwanda street speech, provides real-time fair price benchmarks, alerts you to Rwandan cultural etiquette and safety norms, and generates one-tap USSD payment payloads.
 
----
 
-## 🏆 Hackathon Prize Tracks & Category Submissions
-
-Muraho Live was built for **Hacktoberfest Hack Day Kigali 2026 (Build54 & ALX & GDG Rwanda)** and enters the following prize categories:
-
-| Prize Track | Why Muraho Live Qualifies | Implementation Details |
-| :--- | :--- | :--- |
-| **Best Use of Gemma 4** | Uses open-weight multimodal intelligence for rapid prototyping and lightweight real-world community reasoning. | Harnesses Google Gemma & Gemini for colloquial Kinyarwanda vernacular slang understanding (`Bite se`, `wangu`, `gutwika`), Rwandan transport heuristics, and cultural safety advisories. |
-| **Best Open-Source AI Project** | Fully open-source project (MIT licensed) adapting open-weight speech models for African low-resource languages. | Integrates Hugging Face open-weight Kinyarwanda models (`badrex/w2v-bert-2.0-kinyarwanda-asr` & `facebook/mms-tts-kin`) with an extensible local fallback harness. |
-
----
-
-## ⚡ 2-Minute Pitch Script for Hackathon Judges
-
-> *"Judges, in fast-growing African metropolises like Kigali, everyday street interactions happen in vibrant colloquial dialects and cashless USSD payment flows.*
->
-> *Existing translation apps completely fail on the street. Standard translators only know textbook phrasing—they don't know Kigali street slang like 'Bite se motari' or 'ntwike ikirere', they don't know RURA-regulated transit fare brackets, and they can't construct the MTN MoMo USSD payment strings needed to settle up with drivers and market vendors.*
->
-> *Enter **Muraho Live**. Built with Next.js 14 and powered by **Google Gemma / Gemini** for street slang reasoning, **ElevenLabs** for ultra-lifelike Kigali-accented voice output, and **Groq** for sub-150ms speech interpretation.*
->
-> *Watch this: I tap the mic and say: 'Hey, I need to get from Kigali Downtown to Kigali Convention Centre. Ask the motari for a fair price.'*
->
-> *Muraho Live immediately responds in vernacular Kinyarwanda: 'Bite se motari! Ndashaka kugera KCC. Mpa igiciro kizima bro.' At the same time, it pops up a Cultural Alert: 'Fair Fare Benchmark: 1,000 – 1,200 RWF. Do not pay more than 1,500 RWF! Always demand an Ingofero helmet.'*
->
-> *When the ride ends, Muraho Live converts the agreed fare into a ready-to-dial `*182*8*1*CODE*1200#` MTN Mobile Money USSD code — eliminating payment friction across Africa's leading cashless city.*
->
-> *And if the network drops in a rural valley? Muraho Live has pre-cached offline fail-safe scenarios for moto hailing, market bargaining, and emergency contacts.*
->
-> *Muraho Live isn't just a language translator — it is your hyper-local cultural copilot. Thank you."*
-
----
 
 ## 🏗️ System Architecture
 
@@ -99,7 +68,7 @@ flowchart TD
 
 ---
 
-## 🔑 Key Features
+##  Key Features
 
 1. **Push-to-Talk & Live Audio Capture (`components/AudioController.tsx`)**
    - Captures microphone audio using the HTML5 `MediaRecorder` & `AudioContext` APIs.
@@ -127,7 +96,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Tech Stack & Integrations
+##  Tech Stack & Integrations
 
 - **Frontend:** Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, Lucide Icons
 - **Audio Engine:** Web Audio API (`AudioContext`, `AnalyserNode`, `MediaStream`)
@@ -144,7 +113,7 @@ flowchart TD
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js `20.x` or later
