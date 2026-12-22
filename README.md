@@ -215,4 +215,4 @@ Muraho Live is fully configured as an installable mobile PWA:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE). Built with ❤️ for Kigali, Rwanda.
+This project is licensed under the [MIT License](LICENSE). 
